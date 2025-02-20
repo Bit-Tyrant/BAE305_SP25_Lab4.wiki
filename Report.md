@@ -27,9 +27,28 @@ By: Zachary Lloyd & Z Uruakpa
 ***
 ## Assembly Procedures
 ***
-![20250213_145604](https://github.com/user-attachments/assets/094d24f5-8617-4fdc-8f60-79b65fe6851b)
-![20250213_150009](https://github.com/user-attachments/assets/b9790d19-8f8f-4397-acc7-8a93fa3f2fe2)
-![20250213_160658](https://github.com/user-attachments/assets/d0585fb3-669e-40af-ba0b-e133bfb66f1a)
+### Part 1
+***
+
+Circuits 1, 2, and 3 were constructed according to the diagram and including a potentiometer to test voltage inputs and outputs.
+
+<img src=https://github.com/user-attachments/assets/2c122206-72d2-49e5-bea4-a34b438d679a width=50%>
+
+*Image 1.* POV for Circuit 1, which is the style of Circuit 2 and 3 as well.
+
+***
+
+<img src=https://github.com/user-attachments/assets/cb9ef8dc-80c7-4df5-9971-9c16d9222afd width=50%>
+
+*Image 2.* Top view for Circuit 1.
+
+***
+### Part 2
+***
+
+<img src=https://github.com/user-attachments/assets/bddcbde6-40eb-483b-8023-51e0ae052d29 width=50%>
+
+*Image 3.* Setup for testing Circuit 4, overhead view
 
 
 ***
@@ -72,6 +91,10 @@ By: Zachary Lloyd & Z Uruakpa
 ### Part 1, Circuit 1
 ***
 
+<img  src=https://github.com/user-attachments/assets/7fe3547e-9679-4350-a5e4-68bfe2579d72 width=25%>
+
+*Figure 1*. Circuit 1, inverting op amp.
+
 **V<sub>out</sub> = -V<sub>in</sub> × (R<sub>5</sub> / R<sub>6</sub>)**
 
 *Equation 1*. Expected Voltage Output according to the equation for inverting amplifiers
@@ -90,12 +113,17 @@ By: Zachary Lloyd & Z Uruakpa
 | 14.05 | -12.9 | -14.03 |
 | 14.99 | -12.9 | -14.97 |
 
+***
+### Part 1, Circuit 2
+***
+<img src=https://github.com/user-attachments/assets/a16a6556-9575-47fb-8ce7-89192040f5a1 width=25%>
 
+*Figure 2.* Moderate gain op amp circuit
 
-![20250213_160655](https://github.com/user-attachments/assets/213ae13a-8676-40b4-8fde-aa53775ac2c1)
-![20250213_163954](https://github.com/user-attachments/assets/4864182a-6894-4a69-a256-32185dcfe334)
-![20250213_164821](https://github.com/user-attachments/assets/fd61d5f8-a8dc-46ff-b714-45e48f87b89d)
-![20250213_165814](https://github.com/user-attachments/assets/2cca79c2-3ed8-44f3-9cf6-bcc6c74ea1de)
+![20250213_160655](https://github.com/user-attachments/assets/70e7d96d-f8f1-489d-b369-cdfc7c962d35)
+![20250213_163954](https://github.com/user-attachments/assets/8030a6a5-c0c8-476c-b717-ab7d6b6ec5f2)
+![20250213_164821](https://github.com/user-attachments/assets/45d0c12b-dbd2-466f-b368-f25ec8a3e2c1)
+![20250213_165814](https://github.com/user-attachments/assets/dd817af0-49ff-4256-85bd-83c826d8b914)
 
 
 ***
