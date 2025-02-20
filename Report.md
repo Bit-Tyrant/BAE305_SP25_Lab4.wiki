@@ -47,6 +47,8 @@ By: Zachary Lloyd & Z Uruakpa
 ***
 ## Test Procedure and Results
 ***
+### Setup
+***
 
 *Table 1.* The expected and measured values of the resistors and capacitors that we've set aside for the lab.
 
@@ -67,6 +69,12 @@ By: Zachary Lloyd & Z Uruakpa
 
 
 ***
+### Part 1, Circuit 1
+***
+
+**V<sub>out</sub> = -V<sub>in</sub> × (R<sub>5</sub> / R<sub>6</sub>)**
+
+*Equation 1*. Expected Voltage Output according to the equation for inverting amplifiers
 
 *Table 2.* The Voltage Values in and out of Circuit 1, compared to the expected value based on the equation for an Inverting Amplifier Op-Amp
 
