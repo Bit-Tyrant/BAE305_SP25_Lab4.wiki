@@ -16,9 +16,9 @@ By: Zachary Lloyd & Z Uruakpa
 
 • A Bread Board
 
-• Resistors: 1 kΩ, 4.7 kΩ, 8.2 kΩ, 22 kΩ, two 68 kΩ, 220 kΩ, 330 kΩ, 1.5 MΩ
+• Resistors: *See Table 1*
 
-• Capacitors: 1nF and 100 nF
+• Capacitors: *See Table 1*
 
 • An LM741 Op Amp
 
@@ -47,6 +47,41 @@ By: Zachary Lloyd & Z Uruakpa
 ***
 ## Test Procedure and Results
 ***
+
+*Table 1.* The expected and measured values of the resistors and capacitors that we've set aside for the lab.
+
+| Label | Expected (k&Omega) | Measured (k&Omega) |
+|-|-|-|
+| R<sub>1</sub> | 1 | 0.982 |
+| R<sub>2</sub> | 4.7 | 4.623 |
+| R<sub>3</sub> | 8.2 | 8.11 |
+| R<sub>4</sub> | 22 | 21.66 |
+| R<sub>5</sub> | 68 | 66.7 |
+| R<sub>6</sub> | 68 | 66.8 |
+| R<sub>7</sub> | 220 | 217.6 |
+| R<sub>8</sub> | 330 | 326.4 |
+| R<sub>9</sub> | 1500 | 1499 |
+| - | Expected (nF) | Measured (nF) |
+| C<sub>1</sub> | 1 | 10.5 |
+| C<sub>2</sub> | 100 | 109 |
+
+
+***
+
+*Table 2.* 
+
+| V<sub>in</sub> (V) | V<sub>out</sub> (V) |
+|-|-|
+| -15 | 14.98 |
+| -13.71 | 13.75 |
+| -10.67 | 11.34 |
+| -6.05 | 6.11 |
+| 0.002 | 0.014 |
+| 6.42 | -6.4 |
+| 12.55 | -12.52 |
+| 14.05 | -12.9 |
+| 14.99 | -12.9 |
+
 ![20250213_160655](https://github.com/user-attachments/assets/213ae13a-8676-40b4-8fde-aa53775ac2c1)
 ![20250213_163954](https://github.com/user-attachments/assets/4864182a-6894-4a69-a256-32185dcfe334)
 ![20250213_164821](https://github.com/user-attachments/assets/fd61d5f8-a8dc-46ff-b714-45e48f87b89d)
@@ -57,8 +92,15 @@ By: Zachary Lloyd & Z Uruakpa
 ## Discussion
 ***
 
+Discussion Questions:
+
+a.	Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+
+b.	Comment on the limits of op-amp circuits with respect to maximum output voltage.
+
+c.	Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+
 
 ***
 ## Conclusion
 ***
-
