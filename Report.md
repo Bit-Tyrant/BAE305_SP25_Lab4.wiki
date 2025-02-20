@@ -50,7 +50,7 @@ By: Zachary Lloyd & Z Uruakpa
 
 *Table 1.* The expected and measured values of the resistors and capacitors that we've set aside for the lab.
 
-| Label | Expected (k&omega;) | Measured (k&omega;) |
+| Label | Expected (k&Omega;) | Measured (k&Omega;) |
 |-|-|-|
 | R<sub>1</sub> | 1 | 0.982 |
 | R<sub>2</sub> | 4.7 | 4.623 |
