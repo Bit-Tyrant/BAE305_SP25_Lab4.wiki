@@ -68,19 +68,21 @@ By: Zachary Lloyd & Z Uruakpa
 
 ***
 
-*Table 2.* 
+*Table 2.* The Voltage Values in and out of Circuit 1, compared to the expected value based on the equation for an Inverting Amplifier Op-Amp
 
-| V<sub>in</sub> (V) | V<sub>out</sub> (V) |
-|-|-|
-| -15 | 14.98 |
-| -13.71 | 13.75 |
-| -10.67 | 11.34 |
-| -6.05 | 6.11 |
-| 0.002 | 0.014 |
-| 6.42 | -6.4 |
-| 12.55 | -12.52 |
-| 14.05 | -12.9 |
-| 14.99 | -12.9 |
+| V<sub>in</sub> (V) | V<sub>out</sub> (V) | Expected (V) |
+|-|-|-|
+| -15 | 14.98 | 14.98 |
+| -13.71 | 13.75 | 13.69 |
+| -10.67 | 11.34 | 10.65 |
+| -6.05 | 6.11 | 6.04 |
+| 0.002 | 0.014 | -0.002 |
+| 6.42 | -6.4 | -6.41 |
+| 12.55 | -12.52 | -12.53 |
+| 14.05 | -12.9 | -14.03 |
+| 14.99 | -12.9 | -14.97 |
+
+
 
 ![20250213_160655](https://github.com/user-attachments/assets/213ae13a-8676-40b4-8fde-aa53775ac2c1)
 ![20250213_163954](https://github.com/user-attachments/assets/4864182a-6894-4a69-a256-32185dcfe334)
