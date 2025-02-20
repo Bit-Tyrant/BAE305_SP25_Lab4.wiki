@@ -113,6 +113,10 @@ Circuits 1, 2, and 3 were constructed according to the diagram and including a p
 | 14.05 | -12.9 | -14.03 |
 | 14.99 | -12.9 | -14.97 |
 
+<img src=https://github.com/user-attachments/assets/80448583-aa14-42fd-9c66-61de269f6ede width=75%>
+
+*Graph 1*. Expected vs. Measured Voltage Output (V)
+
 ***
 ### Part 1, Circuit 2
 ***
