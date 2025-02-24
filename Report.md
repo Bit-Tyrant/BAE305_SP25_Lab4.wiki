@@ -7,7 +7,7 @@ By: Zachary Lloyd & Z Uruakpa
 ## Summary
 ***
 
-
+We didn't complete the lab in the time allotted. However, from what of the lab we did complete, we verified the general equation of **V<sub>out</sub> = -V<sub>in</sub> × (R<sub>5</sub> / R<sub>6</sub>)** for inverting op amp circuits by testing 3 of such circuits; a zero gain, moderate gain, and a high gain inverting op amp circuit. Finally, we also determined the frequency limit for the LM741 Op Amp to be ≈99 kHz.
 
 ***
 ## Materials
@@ -144,30 +144,40 @@ Circuits 1, 2, and 3 were constructed according to the diagram and including a p
 
 <img src= https://github.com/user-attachments/assets/8030a6a5-c0c8-476c-b717-ab7d6b6ec5f2 width = 50%>
 
-*Image 4.* High Gain visualized on the Oscilloscope
+*Image 5.* High Gain visualized on the Oscilloscope
 
 *Table 4.* The measured and calculated gain on Circuit 3.
 
 |-| Calculation | Gain |
 |-|-|-|
 | Measured Gain (V<sub>out</sub>/V<sub>in</sub>) |  50.0V/0.02V | 2500 |
-| Expected Gain (R<sub>8</sub>/R<sub>3</sub>) | 1.5M&Omega;/1k&Omega; | 1500 |
+| Expected Gain (R<sub>9</sub>/R<sub>1</sub>) | 1.5M&Omega;/1k&Omega; | 1500 |
 
-![20250213_164821](https://github.com/user-attachments/assets/45d0c12b-dbd2-466f-b368-f25ec8a3e2c1)
-![20250213_165814](https://github.com/user-attachments/assets/dd817af0-49ff-4256-85bd-83c826d8b914)
+***
+### Part 2, Circuit 1
+***
+
+<img src=https://github.com/user-attachments/assets/dd817af0-49ff-4256-85bd-83c826d8b914 width=50%>
+
+*Image 6.* The frequency limit demonstrated on the oscilloscope.
+
+*Table 5.* Part 2 Circuit 1 Results
+| V<sub>in</sub> (V) | V<sub>out</sub> (V) | Gain |
+| - | - | - |
+| 1.18 | 1.16 | 1.02 |
+
+**Freq Limit** ≈ 99 kHz
 
 
 ***
 ## Discussion
 ***
 
-Discussion Questions:
+In Circuit 1, we don't expect any gain on the op amp because the resistors are equal to each other. Based on *Graph 1*, Circuit 1 maintains a linear relationship and a 1:1 ratio, with the exception of the 3 lowest points in the negatives. In Circuit 2, the calculation expects a gain of ≈40, which is close to the measurement of the V<sub>out</sub>/V<sub>in</sub> ratio (the measured gain), at ≈39. In Circuit 3, there is a large difference between the expected gain, 1500, to the measured gain, 2500. In Circuit 4, the gain is practically identical to what would be expected, 1.
 
-a.	Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+The maximum output voltage is dependent on the limits of the power supply and the difference between the resistors that determine the gain.
 
-b.	Comment on the limits of op-amp circuits with respect to maximum output voltage.
-
-c.	Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+According to the data found on testing Circuit 1, the LM741 Op-Amps aren't symmetric in positive and negative voltage output. Due to potential for experimental error, it's possible that they are symmetric, contrary to the data.
 
 
 ***
