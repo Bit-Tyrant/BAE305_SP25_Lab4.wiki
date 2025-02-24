@@ -124,8 +124,35 @@ Circuits 1, 2, and 3 were constructed according to the diagram and including a p
 
 *Figure 2.* Moderate gain op amp circuit
 
-![20250213_160655](https://github.com/user-attachments/assets/70e7d96d-f8f1-489d-b369-cdfc7c962d35)
-![20250213_163954](https://github.com/user-attachments/assets/8030a6a5-c0c8-476c-b717-ab7d6b6ec5f2)
+<img src=https://github.com/user-attachments/assets/70e7d96d-f8f1-489d-b369-cdfc7c962d35 width=50%>
+
+*Image 4.* Medium Gain visualized on the Oscilloscope, prior to final adjustments that lead to the measurement
+
+*Table 3.* The measured and calculated gain on Circuit 2.
+
+|-| Calculation | Gain |
+|-|-|-|
+| Measured Gain (V<sub>out</sub>/V<sub>in</sub>) | 1.542V/0.0395V | 39.987 |
+| Expected Gain (R<sub>8</sub>/R<sub>3</sub>) | 330k&Omega;/8.2k&Omega; | 40.244 |
+
+***
+### Part 1, Circuit 3
+***
+<img src= https://github.com/user-attachments/assets/6d1dc9fb-00be-4cfc-a516-29a40d0b468a width=25%>
+
+*Figure 3.* High gain op amp circuit
+
+<img src= https://github.com/user-attachments/assets/8030a6a5-c0c8-476c-b717-ab7d6b6ec5f2 width = 50%>
+
+*Image 4.* High Gain visualized on the Oscilloscope
+
+*Table 4.* The measured and calculated gain on Circuit 3.
+
+|-| Calculation | Gain |
+|-|-|-|
+| Measured Gain (V<sub>out</sub>/V<sub>in</sub>) |  50.0V/0.02V | 2500 |
+| Expected Gain (R<sub>8</sub>/R<sub>3</sub>) | 1.5M&Omega;/1k&Omega; | 1500 |
+
 ![20250213_164821](https://github.com/user-attachments/assets/45d0c12b-dbd2-466f-b368-f25ec8a3e2c1)
 ![20250213_165814](https://github.com/user-attachments/assets/dd817af0-49ff-4256-85bd-83c826d8b914)
 
