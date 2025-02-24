@@ -6,6 +6,7 @@ By: Zachary Lloyd & Z Uruakpa
 ***
 ## Summary
 ***
+The intention of this lab is to learn how to use, construct, and discover performance limitations on op amp circuits/devices.
 
 We didn't complete the lab in the time allotted. However, from what of the lab we did complete, we verified the general equation of **V<sub>out</sub> = -V<sub>in</sub> × (R<sub>5</sub> / R<sub>6</sub>)** for inverting op amp circuits by testing 3 of such circuits; a zero gain, moderate gain, and a high gain inverting op amp circuit. Finally, we also determined the frequency limit for the LM741 Op Amp to be ≈99 kHz.
 
@@ -112,6 +113,7 @@ Circuits 1, 2, and 3 were constructed according to the diagram and including a p
 | 12.55 | -12.52 | -12.53 |
 | 14.05 | -12.9 | -14.03 |
 | 14.99 | -12.9 | -14.97 |
+|-|Avg Gain| 1.02|
 
 <img src=https://github.com/user-attachments/assets/80448583-aa14-42fd-9c66-61de269f6ede width=75%>
 
@@ -156,6 +158,9 @@ Circuits 1, 2, and 3 were constructed according to the diagram and including a p
 ***
 ### Part 2, Circuit 1
 ***
+<img src=https://github.com/user-attachments/assets/d28079ed-4146-47ef-9879-d332611628a0 width=25%>
+
+*Figure 4.* Part 2, Circuit 1 schematic, a voltage follower op-amp
 
 <img src=https://github.com/user-attachments/assets/dd817af0-49ff-4256-85bd-83c826d8b914 width=50%>
 
@@ -183,3 +188,4 @@ According to the data found on testing Circuit 1, the LM741 Op-Amps aren't symme
 ***
 ## Conclusion
 ***
+We verified the general equation of **V<sub>out</sub> = -V<sub>in</sub> × (R<sub>5</sub> / R<sub>6</sub>)** for inverting op amp circuits by evaluating 3 of such circuits. Circuit 1 was meant to have voltage output that was the same as the input, which means a gain of 1; on average it had a gain of 1.02. Circuit 2 simulated moderate gain, with an intended voltage output of 40, and we discovered 39. The high gain inverting op amp circuit that we intended to have a gain of 1500 that came out to 2500. Using a voltage follower Op Amp on Circuit 4, we also determined the frequency limit for the LM741 Op Amp to be ≈99 kHz, while the gain was 1.02.
